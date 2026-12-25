@@ -1,6 +1,6 @@
 # 基于知识图谱的糖尿病智能健康处方系统  
 
-**本仓库采用MITNC开源许可，不对Anthropic以及与其相关联的企业、组织、个人授权！写得再简陋的项目也是代码数据，我无法容忍它被反人类组织使用！**  
+**本仓库采用MITNC开源许可，不对Anthropic及其相关联的企业、组织、个人授权！写得再简陋的项目也是代码数据，我无法容忍它被反人类组织使用！**  
 
 **This repository is licensed under MITNC and does not authorize Anthropic or any affiliated entities, organizations, or individuals! Any use of this repository by anti-human organizations is strictly prohibited!**  
 
